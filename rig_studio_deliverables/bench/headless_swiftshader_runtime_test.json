@@ -1,0 +1,470 @@
+{
+ "note": "headless Chromium + SwiftShader (software GPU) on a cloud container: functional check only, not a phone result",
+ "res": {
+  "repo": {
+   "format": "baannabun.rigbench/1",
+   "env": {
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.36 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "webgl": 2,
+    "devicePixelRatio": 1,
+    "screen": [
+     915,
+     412
+    ],
+    "viewport": [
+     915,
+     412
+    ],
+    "cores": 4,
+    "deviceMemoryGB": 16,
+    "templates": [
+     "player",
+     "ph01"
+    ],
+    "bones": 40,
+    "date": "2026-12-06T15:41:50.272Z",
+    "note": "วัดบนอุปกรณ์/เบราว์เซอร์ที่เปิดหน้านี้เท่านั้น · ผลจาก headless หรือคอมพิวเตอร์ ไม่ใช่ผลของ Xiaomi 15"
+   },
+   "results": [
+    {
+     "n": 1,
+     "measured": {
+      "fpsAvg": 60,
+      "frameAvgMs": 16.66,
+      "frameP95Ms": 16.7,
+      "frameP99Ms": 16.8,
+      "fps1Low": 59.5,
+      "jsCpuMs": 0.26,
+      "animMs": 0.043,
+      "animP95Ms": 0.2,
+      "drawCalls": 1,
+      "triangles": 1014,
+      "visible": 1,
+      "total": 1,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 23.4,
+      "dirChangesPerSec": 1.5,
+      "animChangesPerSec": 0.5,
+      "frames": 120,
+      "seconds": 2
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 373,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 15,
+     "measured": {
+      "fpsAvg": 23.7,
+      "frameAvgMs": 42.18,
+      "frameP95Ms": 50.1,
+      "frameP99Ms": 50.1,
+      "fps1Low": 20,
+      "jsCpuMs": 0.76,
+      "animMs": 0.271,
+      "animP95Ms": 0.4,
+      "drawCalls": 15,
+      "triangles": 24856,
+      "visible": 15,
+      "total": 15,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 23.4,
+      "dirChangesPerSec": 101.4,
+      "animChangesPerSec": 9.2,
+      "frames": 49,
+      "seconds": 2.1
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 2650,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 30,
+     "measured": {
+      "fpsAvg": 16.7,
+      "frameAvgMs": 60,
+      "frameP95Ms": 83.3,
+      "frameP99Ms": 83.4,
+      "fps1Low": 12,
+      "jsCpuMs": 1.25,
+      "animMs": 0.566,
+      "animP95Ms": 1.1,
+      "drawCalls": 30,
+      "triangles": 49797,
+      "visible": 30,
+      "total": 30,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 23.4,
+      "dirChangesPerSec": 140.9,
+      "animChangesPerSec": 19.5,
+      "frames": 35,
+      "seconds": 2.1
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 5569,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 50,
+     "measured": {
+      "fpsAvg": 11,
+      "frameAvgMs": 90.57,
+      "frameP95Ms": 100,
+      "frameP99Ms": 100,
+      "fps1Low": 10,
+      "jsCpuMs": 2.24,
+      "animMs": 1.23,
+      "animP95Ms": 1.6,
+      "drawCalls": 50,
+      "triangles": 82138,
+      "visible": 50,
+      "total": 50,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 23.4,
+      "dirChangesPerSec": 138.5,
+      "animChangesPerSec": 27.4,
+      "frames": 23,
+      "seconds": 2.1
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 8236,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 100,
+     "measured": {
+      "fpsAvg": 10,
+      "frameAvgMs": 100,
+      "frameP95Ms": 100,
+      "frameP99Ms": 100,
+      "fps1Low": 10,
+      "jsCpuMs": 3.91,
+      "animMs": 2.313,
+      "animP95Ms": 2.7,
+      "drawCalls": 100,
+      "triangles": 163474,
+      "visible": 100,
+      "total": 100,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 23.4,
+      "dirChangesPerSec": 174.3,
+      "animChangesPerSec": 44.9,
+      "frames": 15,
+      "seconds": 2.2
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 16045,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    }
+   ],
+   "pool": {
+    "created": 100,
+    "reused": 96
+   }
+  },
+  "pkg": {
+   "format": "baannabun.rigbench/1",
+   "env": {
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.8127.36 Safari/537.36",
+    "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "webgl": 2,
+    "devicePixelRatio": 1,
+    "screen": [
+     915,
+     412
+    ],
+    "viewport": [
+     915,
+     412
+    ],
+    "cores": 4,
+    "deviceMemoryGB": 16,
+    "templates": [
+     "player",
+     "ph01"
+    ],
+    "bones": 40,
+    "date": "2026-12-06T15:42:25.609Z",
+    "note": "วัดบนอุปกรณ์/เบราว์เซอร์ที่เปิดหน้านี้เท่านั้น · ผลจาก headless หรือคอมพิวเตอร์ ไม่ใช่ผลของ Xiaomi 15"
+   },
+   "results": [
+    {
+     "n": 1,
+     "measured": {
+      "fpsAvg": 60,
+      "frameAvgMs": 16.66,
+      "frameP95Ms": 16.7,
+      "frameP99Ms": 16.8,
+      "fps1Low": 59.5,
+      "jsCpuMs": 0.2,
+      "animMs": 0.05,
+      "animP95Ms": 0.2,
+      "drawCalls": 1,
+      "triangles": 1248,
+      "visible": 1,
+      "total": 1,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 22,
+      "dirChangesPerSec": 4,
+      "animChangesPerSec": 1,
+      "frames": 60,
+      "seconds": 1
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 350,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 15,
+     "measured": {
+      "fpsAvg": 29.1,
+      "frameAvgMs": 34.41,
+      "frameP95Ms": 50,
+      "frameP99Ms": 50,
+      "fps1Low": 20,
+      "jsCpuMs": 0.61,
+      "animMs": 0.216,
+      "animP95Ms": 0.3,
+      "drawCalls": 15,
+      "triangles": 24327,
+      "visible": 15,
+      "total": 15,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 22,
+      "dirChangesPerSec": 116.3,
+      "animChangesPerSec": 10.4,
+      "frames": 31,
+      "seconds": 1.1
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 3250,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 30,
+     "measured": {
+      "fpsAvg": 18.2,
+      "frameAvgMs": 55,
+      "frameP95Ms": 66.7,
+      "frameP99Ms": 66.7,
+      "fps1Low": 15,
+      "jsCpuMs": 0.96,
+      "animMs": 0.44,
+      "animP95Ms": 0.7,
+      "drawCalls": 30,
+      "triangles": 49367,
+      "visible": 30,
+      "total": 30,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 22,
+      "dirChangesPerSec": 177.8,
+      "animChangesPerSec": 18.3,
+      "frames": 20,
+      "seconds": 1.1
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 6350,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 50,
+     "measured": {
+      "fpsAvg": 13.2,
+      "frameAvgMs": 75.55,
+      "frameP95Ms": 83.4,
+      "frameP99Ms": 83.4,
+      "fps1Low": 12,
+      "jsCpuMs": 1.69,
+      "animMs": 0.92,
+      "animP95Ms": 1.2,
+      "drawCalls": 50,
+      "triangles": 80673,
+      "visible": 50,
+      "total": 50,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 22,
+      "dirChangesPerSec": 198.9,
+      "animChangesPerSec": 32,
+      "frames": 15,
+      "seconds": 1.1
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 7194,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    },
+    {
+     "n": 100,
+     "measured": {
+      "fpsAvg": 10,
+      "frameAvgMs": 100,
+      "frameP95Ms": 100,
+      "frameP99Ms": 100,
+      "fps1Low": 10,
+      "jsCpuMs": 3.66,
+      "animMs": 2.211,
+      "animP95Ms": 2.5,
+      "drawCalls": 100,
+      "triangles": 164690,
+      "visible": 100,
+      "total": 100,
+      "renderPx": [
+       915,
+       412
+      ],
+      "dpr": 1,
+      "heapMB": 22,
+      "dirChangesPerSec": 194.3,
+      "animChangesPerSec": 38.2,
+      "frames": 9,
+      "seconds": 1.3
+     },
+     "estimated": {
+      "textureMB": 75.2,
+      "netBytesPerSec": 16898,
+      "gpuTimeMs": "ไม่ได้วัด (ไม่มี GPU timer)"
+     },
+     "settings": {
+      "animHz": 30,
+      "lod": true,
+      "cull": true,
+      "netSim": true,
+      "netLatencyMs": 0,
+      "renderScale": 1
+     }
+    }
+   ],
+   "pool": {
+    "created": 100,
+    "reused": 96
+   }
+  }
+ },
+ "fails": []
+}
