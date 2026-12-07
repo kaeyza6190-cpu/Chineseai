@@ -18,6 +18,17 @@ Studio สำหรับ Rig ตัวละคร 2D แบบ 8 ทิศ (sk
 - Studio: https://claude.ai/artifact/2ecpBJ3HkxX6mcsoa3h4L1
 - Benchmark: https://claude.ai/artifact/5edM4Tv4J1RtwqNfnbqMEt
 
+## FINAL update (studio 1.1) · branch `character-rig-studio-v1` @ `722d9b4`
+| ไฟล์ | เนื้อหา |
+|---|---|
+| [FINAL/USER_GUIDE_TH.md](FINAL/USER_GUIDE_TH.md) | คู่มือใช้งานภาษาไทย พร้อมภาพหน้าจอจริง (`FINAL/guide/`) |
+| [FINAL/FEATURE_MATRIX.md](FINAL/FEATURE_MATRIX.md) | ตารางความสามารถ + สถานะทดสอบ |
+| [FINAL/FINAL_QA_REPORT.md](FINAL/FINAL_QA_REPORT.md) | ผลทดสอบ A–F, ไฟล์เดียว, ZIP, ข้อจำกัด (ไม่ได้ทดสอบบนอุปกรณ์จริง) |
+| [FINAL/CHANGELOG.md](FINAL/CHANGELOG.md) | สิ่งที่เพิ่ม/แก้ |
+| [blueprint/PLAYER_01_SW_MASTER_PARTS_BLUEPRINT.png](blueprint/PLAYER_01_SW_MASTER_PARTS_BLUEPRINT.png) | Blueprint ชิ้นส่วน PLAYER_01 ทิศ SW |
+
+ไฟล์ด้านล่างนี้เป็นของ checkpoint ก่อนหน้า (`a992178`) ยกเว้น ASSET_PRODUCTION_SPEC.md ที่อัปเดตเป็นฉบับ FINAL แล้ว
+
 ## เอกสาร
 | ไฟล์ | เนื้อหา |
 |---|---|
